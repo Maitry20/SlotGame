@@ -600,7 +600,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34f64abe33a914978a7712fcc1611f4a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Reel
-  symbolPool: []
+  symbolPool:
+  - {fileID: 11400000, guid: 5094e8ff3c0c14feda1cf9dc95c211cc, type: 2}
+  - {fileID: 11400000, guid: 4d9695f60af354868bcef72d68d305a4, type: 2}
+  - {fileID: 11400000, guid: 0e8abbf9a8bfa40afbd3dd66a77f95f5, type: 2}
+  - {fileID: 11400000, guid: 60a50e01dd665484483e752d31f1f3e4, type: 2}
   visibleRows: 3
   rowHeight: 0.7
   symbolMaxWidth: 1
@@ -617,6 +621,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 835150173}
+  - component: {fileID: 835150174}
   m_Layer: 0
   m_Name: Reel2
   m_TagString: Untagged
@@ -639,6 +644,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 507200835}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &835150174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 835150172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34f64abe33a914978a7712fcc1611f4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
+  symbolPool:
+  - {fileID: 11400000, guid: 5094e8ff3c0c14feda1cf9dc95c211cc, type: 2}
+  - {fileID: 11400000, guid: 4d9695f60af354868bcef72d68d305a4, type: 2}
+  - {fileID: 11400000, guid: 0e8abbf9a8bfa40afbd3dd66a77f95f5, type: 2}
+  - {fileID: 11400000, guid: 60a50e01dd665484483e752d31f1f3e4, type: 2}
+  visibleRows: 3
+  rowHeight: 0.7
+  symbolMaxWidth: 1
+  sortingLayer: Reels
+  spinSpeed: 10
+  overshoot: 0.12
+  settleTime: 0.18
 --- !u!1 &979854516
 GameObject:
   m_ObjectHideFlags: 0
@@ -730,6 +759,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1826958303
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1826958305}
+  - component: {fileID: 1826958304}
+  m_Layer: 0
+  m_Name: SlotMachine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1826958304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1826958303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f70b3ae8c9d14dbd9ba6ee9a3cda4cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotMachine
+  reels:
+  - {fileID: 645928677}
+  - {fileID: 835150174}
+  - {fileID: 1837790889}
+  symbols:
+  - {fileID: 11400000, guid: 5094e8ff3c0c14feda1cf9dc95c211cc, type: 2}
+  - {fileID: 11400000, guid: 4d9695f60af354868bcef72d68d305a4, type: 2}
+  - {fileID: 11400000, guid: 0e8abbf9a8bfa40afbd3dd66a77f95f5, type: 2}
+  - {fileID: 11400000, guid: 60a50e01dd665484483e752d31f1f3e4, type: 2}
+  startingBalance: 1000
+  bet: 10
+  spinTime: 1
+  stopStagger: 0.3
+--- !u!4 &1826958305
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1826958303}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1837790887
 GameObject:
   m_ObjectHideFlags: 0
@@ -739,6 +825,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1837790888}
+  - component: {fileID: 1837790889}
   m_Layer: 0
   m_Name: Reel3
   m_TagString: Untagged
@@ -761,6 +848,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 507200835}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1837790889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837790887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34f64abe33a914978a7712fcc1611f4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
+  symbolPool:
+  - {fileID: 11400000, guid: 5094e8ff3c0c14feda1cf9dc95c211cc, type: 2}
+  - {fileID: 11400000, guid: 4d9695f60af354868bcef72d68d305a4, type: 2}
+  - {fileID: 11400000, guid: 0e8abbf9a8bfa40afbd3dd66a77f95f5, type: 2}
+  - {fileID: 11400000, guid: 60a50e01dd665484483e752d31f1f3e4, type: 2}
+  visibleRows: 3
+  rowHeight: 0.7
+  symbolMaxWidth: 1
+  sortingLayer: Reels
+  spinSpeed: 10
+  overshoot: 0.12
+  settleTime: 0.18
 --- !u!1 &2102388790
 GameObject:
   m_ObjectHideFlags: 0
@@ -863,3 +974,4 @@ SceneRoots:
   - {fileID: 173532641}
   - {fileID: 2102388792}
   - {fileID: 507200835}
+  - {fileID: 1826958305}
