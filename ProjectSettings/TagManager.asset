@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -41,3 +41,20 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 2051084545
+    locked: 0
+  - name: Cabinet
+    uniqueID: 3110159239
+    locked: 0
+  - name: Reels
+    uniqueID: 2920966299
+    locked: 0
+  - name: Frame
+    uniqueID: 2357541097
+    locked: 0
+  - name: UI
+    uniqueID: 2880772587
+    locked: 0
+  m_RenderingLayers:
+  - Default

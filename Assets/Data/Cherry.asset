@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c5493fa7eb8a42f09ccea8de13b6ac5, type: 3}
   m_Name: Cherry
   m_EditorClassIdentifier: Assembly-CSharp::SymbolData
-  symbolId: 
-  sprite: {fileID: 0}
-  weight: 10
+  symbolId: cherry
+  sprite: {fileID: 21300000, guid: 732f51db1eb4d46caa2e283fb25a8e8a, type: 3}
+  weight: 40
   payoutMultiplier: 5
   isWild: 0

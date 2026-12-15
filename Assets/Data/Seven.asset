@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c5493fa7eb8a42f09ccea8de13b6ac5, type: 3}
   m_Name: Seven
   m_EditorClassIdentifier: Assembly-CSharp::SymbolData
-  symbolId: 
-  sprite: {fileID: 0}
+  symbolId: seven
+  sprite: {fileID: 21300000, guid: 3886cff9a6375406fa941bc933504aca, type: 3}
   weight: 10
-  payoutMultiplier: 5
+  payoutMultiplier: 50
   isWild: 0
